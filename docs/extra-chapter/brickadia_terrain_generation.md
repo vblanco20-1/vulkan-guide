@@ -7,7 +7,7 @@ nav_order: 50
 
 The original blog post is on [Brickadia Devlog #9: Large Scale Terrain Generation](https://brickadia.com/blog/devlog-9-large-scale-terrain-generation/). Read the original blog post for the full article, with all of the images and videos.
 
-<iframe src="https://store.steampowered.com/widget/2199420/" frameborder="0" width="646" height="190"></iframe>
+<iframe src="https://store.steampowered.com/widget/2199420/" frameborder="0" width="646" height="190" style="max-width: 100%;"></iframe>
 
 <video autoplay muted loop playsinline width="100%">
     <source src="https://static.brickadia.com/resources/2026-12-17%2018-34-45%20Brickadia%20(edit%201)-sdr.mp4" type="video/mp4">
